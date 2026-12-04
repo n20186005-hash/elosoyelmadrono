@@ -4,6 +4,7 @@ import type { Locale } from '@/i18n/routing';
 import RichInline from '@/components/RichInline';
 import Hero from '@/components/Hero';
 import NearbyVisit, { nearbyUi } from '@/components/NearbyVisit';
+import { guideLocations } from '@/lib/guide-locations';
 import { getTopic, type TopicContent } from '@/lib/topics';
 
 export default function TopicPage({
@@ -21,6 +22,10 @@ export default function TopicPage({
   const domain = `https://${SITE_CONFIG.domain}`;
   const place = topic.place;
   const labels = nearbyUi[locale];
+  const guide = guideLocations[topic.slug];
+  const guideQuery = guide && encodeURIComponent(`${guide.name}, ${guide.address}, Madrid, España`);
+  const guideMap = guideQuery && `https://www.google.com/maps/search/?api=1&query=${guideQuery}`;
+  const guideRoute = guideQuery && `https://www.google.com/maps/dir/?api=1&origin=Puerta%20del%20Sol%2C%20Madrid&destination=${guideQuery}&travelmode=walking`;
   const mapUrl = place && `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`;
 
   const breadcrumbList = {
@@ -63,7 +68,9 @@ export default function TopicPage({
     name: topic.metaTitle[locale],
     description: topic.description[locale],
     inLanguage: locale,
-    about: place
+    about: guide
+      ? { '@type': 'Place', name: guide.name, address: guide.address, hasMap: guideMap }
+      : place
       ? { '@type': 'Place', name: topic.title[locale], address: place.address, hasMap: mapUrl }
       : { '@id': `${domain}#attraction` },
     isPartOf: { '@id': `${domain}#website` },
@@ -90,7 +97,7 @@ export default function TopicPage({
       />
 
       <main>
-        {place && mapUrl && <Hero place={{ title: topic.title[locale], subtitle: topic.description[locale], image: place.photo, alt: place.caption[locale], mapUrl, reviews: labels.reviews, hours: labels.hours }} />}
+        {place && mapUrl && <Hero place={{ title: topic.title[locale], subtitle: topic.description[locale], image: place.photo, alt: place.caption[locale], mapUrl, reviews: labels.openMap, hours: place.heroAccess?.[locale] ?? labels.hours }} />}
         <section className="section-padding">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-8">
             <nav aria-label={{ en: "Breadcrumb", es: "Ruta de navegación", zh: "面包屑导航" }[locale]} className="text-sm mb-6 text-[var(--text-muted)]">
@@ -112,6 +119,19 @@ export default function TopicPage({
                 <a className="underline underline-offset-4" href={`${homePath}#nearby`}>{labels.nearby}</a>
               </div>
             )}
+
+            {guide && <section className="mb-10 p-6 sm:p-8 rounded-2xl bg-[var(--bg-secondary)] border border-[var(--border-color)]">
+              <h2 className="font-display text-2xl font-semibold mb-4">{labels.details}</h2>
+              <dl className="space-y-3">
+                <div><dt className="font-semibold">{labels.address}</dt><dd>{guide.address} · Madrid</dd></div>
+                <div><dt className="font-semibold">{{ es: 'Gestión', en: 'Management', zh: '管理与运营' }[locale]}</dt><dd>{guide.management[locale]}</dd></div>
+                <div><dt className="font-semibold">{labels.hours}</dt><dd>{guide.access[locale]}</dd></div>
+              </dl>
+              <div className="flex flex-wrap gap-x-6 gap-y-2 mt-4">
+                <a className="underline" href={guideRoute}>{labels.getting}</a>
+                <a className="underline" href={guideMap}>{labels.openMap}</a>
+              </div>
+            </section>}
 
             {!place && topic.sections.map((section) => (
               <section key={section.id ?? section.title[locale]} className="mb-8">

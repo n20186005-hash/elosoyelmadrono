@@ -1393,5 +1393,2084 @@
         "按预约参观展览或观景台"
       ]
     }
+  },
+  "plaza-de-la-villa": {
+    "scene": {
+      "es": "Compara la torre medieval de los Lujanes con la portada plateresca de la Casa de Cisneros.",
+      "en": "Compare the medieval Lujanes tower with the Plateresque entrance of Casa de Cisneros.",
+      "zh": "把中世纪的卢哈内斯塔与西斯内罗斯宅邸的银匠式门廊放在一起看。"
+    },
+    "photography": {
+      "es": "En la boca de Calle Mayor, encuadra la estatua con la torre de los Lujanes al fondo.",
+      "en": "From the Calle Mayor entrance, frame the statue against the Lujanes tower.",
+      "zh": "在马约尔街口拍纪念像，把卢哈内斯塔留在背景里。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/plaza-de-la-villa",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Entra desde Calle Mayor y párate junto al monumento a Álvaro de Bazán.",
+        "Recorre con la vista las tres fachadas, de la torre de los Lujanes a la antigua sede municipal."
+      ],
+      "en": [
+        "Enter from Calle Mayor and pause by Álvaro de Bazán’s monument.",
+        "Follow the three façades from the Lujanes tower to the former city hall."
+      ],
+      "zh": [
+        "从马约尔街进入，在阿尔瓦罗·德·巴桑纪念像旁停步。",
+        "沿广场看三侧立面，从卢哈内斯塔一直看到旧市政厅。"
+      ]
+    },
+    "summary": {
+      "es": "La Casa de la Villa sirvió durante siglos como sede del Ayuntamiento.",
+      "en": "Casa de la Villa served as Madrid’s city hall for centuries.",
+      "zh": "市政厅旧址曾长期是马德里市政府的办公地。"
+    },
+    "metro": "Ópera",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Calle Mayor",
+      "Torre de los Lujanes",
+      "Casa de Cisneros"
+    ]
+  },
+  "plaza-de-la-paja": {
+    "scene": {
+      "es": "La plaza cae en pendiente entre la Capilla del Obispo y las terrazas de la parte baja.",
+      "en": "The square slopes from the Bishop’s Chapel down toward the terraces below.",
+      "zh": "广场顺坡展开，上方是主教礼拜堂，下方是露台座位。"
+    },
+    "photography": {
+      "es": "Desde la parte baja, apunta cuesta arriba para incluir el pavimento inclinado y la capilla.",
+      "en": "From the lower end, shoot uphill to include the sloping paving and chapel.",
+      "zh": "从广场低处朝坡上拍，让斜坡铺地和礼拜堂同时入镜。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Plaza_de_la_Paja",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Llega desde San Andrés y mira primero la capilla desde la parte alta.",
+        "Baja por un lateral para ver cuánto cambia la altura respecto a las terrazas."
+      ],
+      "en": [
+        "Approach from San Andrés and look at the chapel from the top of the square first.",
+        "Walk downhill along one side to see the change in level above the terraces."
+      ],
+      "zh": [
+        "从圣安德烈教堂一侧走到广场高处，先看主教礼拜堂。",
+        "再沿侧边下坡，感受它与下方露台之间的落差。"
+      ]
+    },
+    "summary": {
+      "es": "La plaza conserva la trama del Madrid medieval junto a la iglesia de San Andrés.",
+      "en": "The square preserves the pattern of medieval Madrid beside San Andrés Church.",
+      "zh": "广场紧邻圣安德烈教堂，保留了马德里中世纪街巷的格局。"
+    },
+    "metro": "La Latina",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Calle del Príncipe de Anglona",
+      "Capilla del Obispo",
+      "Costanilla de San Andrés"
+    ]
+  },
+  "san-francisco-el-grande": {
+    "scene": {
+      "es": "Desde la carrera se distingue el perfil de la gran cúpula; dentro, busca la capilla con pintura de Goya.",
+      "en": "Spot the great dome from Carrera de San Francisco. Inside, look for the chapel with a painting by Goya.",
+      "zh": "沿圣方济各大街可看见大穹顶，进入圣殿后可找藏有戈雅画作的礼拜堂。"
+    },
+    "photography": {
+      "es": "Retrocede por la Carrera hasta separar en el encuadre la cúpula de las torres de fachada.",
+      "en": "Step back along the Carrera until the dome and façade towers read separately in the frame.",
+      "zh": "沿大街向后退，让穹顶与正面两侧的塔在画面上错开。"
+    },
+    "hours": {
+      "es": "Consulta la franja de visita cultural antes de ir y respeta las celebraciones en curso.",
+      "en": "Check cultural visiting hours in advance and give worshippers space during services.",
+      "zh": "先核对文化参观时段，礼拜期间为参加者留出空间。"
+    },
+    "price": {
+      "es": "Consulta las condiciones de la visita cultural en el enlace del recinto.",
+      "en": "Check the venue link for cultural visit admission.",
+      "zh": "文化参观入场办法请查场馆链接。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_San_Francisco_el_Grande",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Sube por Carrera de San Francisco hasta la fachada.",
+        "Si entras, dedica tiempo a mirar la cúpula desde el centro y las pinturas de las capillas desde cerca."
+      ],
+      "en": [
+        "Follow Carrera de San Francisco to the façade.",
+        "If you go inside, take in the dome from the centre and approach the chapels to see the paintings."
+      ],
+      "zh": [
+        "沿圣方济各大街走到正面。",
+        "入内后先在中央仰看穹顶，再走近礼拜堂看画作。"
+      ]
+    },
+    "summary": {
+      "es": "La basílica neoclásica domina el extremo de la Carrera de San Francisco.",
+      "en": "The neoclassical basilica dominates the end of Carrera de San Francisco.",
+      "zh": "新古典主义圣殿矗立在圣方济各大街尽头。"
+    },
+    "metro": "La Latina",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Carrera de San Francisco",
+      "Fachada principal",
+      "Cúpula"
+    ]
+  },
+  "museo-de-san-isidro": {
+    "scene": {
+      "es": "El museo sigue los orígenes de Madrid y conserva el pozo asociado a la tradición de san Isidro.",
+      "en": "The museum traces Madrid’s origins and preserves the well associated with the tradition of Saint Isidore.",
+      "zh": "博物馆讲述马德里的起源，还保留了与圣伊西德罗传说有关的古井。"
+    },
+    "photography": {
+      "es": "Desde la plaza encuadra el acceso con el pavimento delante. En el patio, si se permite fotografiar, aprovecha una esquina para mostrar dos lados de la galería.",
+      "en": "From the square, include the paving in front of the entrance. If photography is permitted in the courtyard, use a corner to show two sides of the gallery.",
+      "zh": "在广场拍入口时给铺地留些前景。庭院若允许拍摄，可站在一角拍出两侧回廊。"
+    },
+    "hours": {
+      "es": "De martes a domingo, de 10:00 a 20:00. Consulta el calendario municipal para festivos y cierres especiales.",
+      "en": "Tuesday to Sunday, 10:00–20:00. Use the city calendar for public holidays and special closures.",
+      "zh": "周二至周日 10:00–20:00。节假日及临时闭馆请查市政公告。"
+    },
+    "price": {
+      "es": "Entrada general gratuita. Consulta si la actividad elegida requiere reserva.",
+      "en": "General admission is free. Check whether your chosen activity requires a reservation.",
+      "zh": "常设参观免费，参加活动请查看是否需预约。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/museo-de-san-isidro-los-origenes-de-madrid",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Entra por la plaza de San Andrés y dedica la primera parte a las piezas arqueológicas.",
+        "Deja el patio y el Pozo del Milagro para entender la historia de la casa que alberga el museo."
+      ],
+      "en": [
+        "Enter from Plaza de San Andrés and start with the archaeology.",
+        "Save the courtyard and Miracle Well for the story of the house that holds the museum."
+      ],
+      "zh": [
+        "从圣安德烈广场进入，先看考古展。",
+        "再到庭院和奇迹井，了解这座博物馆所在宅邸的故事。"
+      ]
+    },
+    "summary": {
+      "es": "Los fondos arqueológicos permiten seguir la historia local desde la prehistoria hasta la formación de la ciudad.",
+      "en": "The archaeological collections follow local history from prehistory to the formation of the city.",
+      "zh": "考古馆藏从史前时期讲到马德里城市的形成。"
+    },
+    "metro": "La Latina",
+    "heroAccess": {
+      "es": "Mar–dom desde las 10 h",
+      "en": "Tue–Sun from 10 am",
+      "zh": "周二至周日 10 时起"
+    },
+    "landmarks": [
+      "Plaza de San Andrés",
+      "Patio renacentista",
+      "Pozo del Milagro"
+    ]
+  },
+  "jardin-del-principe-de-anglona": {
+    "scene": {
+      "es": "Tras el muro de la plaza, los senderos de ladrillo convergen en una pequeña fuente.",
+      "en": "Behind the square’s wall, brick paths converge on a small fountain.",
+      "zh": "广场围墙后，砖砌小径汇向一座小喷泉。"
+    },
+    "photography": {
+      "es": "Desde el inicio del sendero central, usa las líneas del ladrillo para dirigir la vista hacia la fuente.",
+      "en": "At the start of the central path, use the lines of the brick paving to lead the eye to the fountain.",
+      "zh": "从中央小径起点取景，让砖地的线条带向喷泉。"
+    },
+    "hours": {
+      "es": "Consulta el horario y los avisos municipales antes de ir; el acceso puede cambiar por meteorología o mantenimiento.",
+      "en": "Check city opening hours and notices before going. Access can change for weather or maintenance.",
+      "zh": "出发前查市政开放时段和公告。天气或养护可能影响入口开放。"
+    },
+    "price": {
+      "es": "El paseo por el jardín es gratuito; los servicios tienen sus propias tarifas.",
+      "en": "Walking in the garden is free. Services have their own prices.",
+      "zh": "园内步行免费，园内服务另有收费。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Jard%C3%ADn_del_Pr%C3%ADncipe_de_Anglona",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Busca la entrada junto al muro de la Plaza de la Paja.",
+        "Recorre primero el perímetro y después el sendero central para apreciar el dibujo de los setos."
+      ],
+      "en": [
+        "Find the entrance by the wall on Plaza de la Paja.",
+        "Walk the perimeter before taking the central path to see the pattern of the hedges."
+      ],
+      "zh": [
+        "在草料广场沿围墙找入口。",
+        "先沿园边走一圈，再走中央小径，从不同方向看绿篱的几何图案。"
+      ]
+    },
+    "summary": {
+      "es": "El trazado geométrico conserva la escala de un jardín urbano ligado a un antiguo palacio.",
+      "en": "The geometric layout preserves the intimate scale of a city garden attached to a former palace.",
+      "zh": "几何形小径保留了昔日宫邸附属城市花园的小尺度。"
+    },
+    "metro": "La Latina",
+    "heroAccess": {
+      "es": "Horarios del parque",
+      "en": "Park access hours",
+      "zh": "查看园区开放时段"
+    },
+    "landmarks": [
+      "Plaza de la Paja",
+      "Entrada del jardín",
+      "Fuente central"
+    ]
+  },
+  "puerta-de-toledo": {
+    "scene": {
+      "es": "El arco central y los dos pasos laterales forman una composición simétrica visible desde la acera de la glorieta.",
+      "en": "The middle arch and the two side openings form a symmetrical composition visible from the pavement around the roundabout.",
+      "zh": "从环岛外围人行道可看清主拱和两侧通道组成的对称轮廓。"
+    },
+    "photography": {
+      "es": "Desde la acera de Calle de Toledo, busca un encuadre frontal de los tres vanos.",
+      "en": "From the Calle de Toledo pavement, frame the three openings head-on.",
+      "zh": "在托莱多街人行道上正对取景，把三道拱口放进同一画面。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/puerta-de-toledo",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Llega por Calle de Toledo y detente en la acera antes de la glorieta.",
+        "Usa los cruces señalizados para observar los dos lados desde el perímetro."
+      ],
+      "en": [
+        "Arrive along Calle de Toledo and pause on the pavement before the roundabout.",
+        "Use marked crossings to see both sides from its perimeter."
+      ],
+      "zh": [
+        "沿托莱多街走到环岛外围人行道。",
+        "利用标记过的过街路线，在环岛外围比较城门两面。"
+      ]
+    },
+    "summary": {
+      "es": "La puerta monumental se levantó en el siglo XIX y conserva la memoria de una entrada histórica de Madrid.",
+      "en": "The nineteenth-century monument recalls one of Madrid’s historical entrances.",
+      "zh": "这座十九世纪的纪念性城门，保留了马德里历史入口的记忆。"
+    },
+    "metro": "Puerta de Toledo",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Calle de Toledo",
+      "Glorieta de la Puerta de Toledo",
+      "Acera perimetral"
+    ]
+  },
+  "el-rastro": {
+    "scene": {
+      "es": "La calle baja entre puestos de ropa y objetos usados; las calles laterales son una buena segunda vuelta para buscar antigüedades.",
+      "en": "Browse clothes and second-hand goods downhill, then try the side streets for antiques.",
+      "zh": "主街沿坡向下，摊位卖衣物和二手物品。逛完主街，再到支路找古董。"
+    },
+    "photography": {
+      "es": "Desde la parte alta de Ribera de Curtidores, fotografía las hileras de puestos mirando cuesta abajo sin bloquear el paso.",
+      "en": "From the upper end of Ribera de Curtidores, shoot downhill along the rows of stalls while leaving the walkway clear.",
+      "zh": "从库尔蒂多雷斯街高处顺坡拍成排摊位，站在不挡路的位置。"
+    },
+    "hours": {
+      "es": "Domingos y festivos, de 9:00 a 15:00. Empieza temprano en Cascorro y sigue los puestos hacia Ribera de Curtidores.",
+      "en": "Sundays and public holidays, 9 am to 3 pm. Start early at Cascorro and follow the stalls into Ribera de Curtidores.",
+      "zh": "周日和节假日9:00至15:00。建议早点到卡斯科罗，沿摊位走入库尔蒂多雷斯街。"
+    },
+    "price": {
+      "es": "El acceso al mercado es libre. Cada puesto fija sus precios.",
+      "en": "Market access is free. Individual vendors set their prices.",
+      "zh": "进入市场免费，各摊位自行定价。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Rastro_de_Madrid",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Empieza en Cascorro durante la mañana de mercado.",
+        "Baja por Ribera de Curtidores, y si buscas muebles u objetos antiguos, reserva tiempo para las calles laterales."
+      ],
+      "en": [
+        "Start in Cascorro on market morning.",
+        "Walk down Ribera de Curtidores and allow time for the side streets if you are looking for furniture or antiques."
+      ],
+      "zh": [
+        "开市日上午从卡斯科罗广场开始。",
+        "沿库尔蒂多雷斯街下行，想淘家具或古董就给支路多留些时间。"
+      ]
+    },
+    "summary": {
+      "es": "Ribera de Curtidores recuerda por su nombre los antiguos oficios del cuero del barrio.",
+      "en": "The name Ribera de Curtidores recalls the neighbourhood’s former leather trades.",
+      "zh": "库尔蒂多雷斯街名意为制革工人，留下了这一带昔日皮革行业的痕迹。"
+    },
+    "metro": "La Latina",
+    "heroAccess": {
+      "es": "Domingos y festivos · 09:00–15:00",
+      "en": "Sundays and holidays · 09:00–15:00",
+      "zh": "周日和节假日 · 09:00–15:00"
+    },
+    "landmarks": [
+      "Plaza de Cascorro",
+      "Ribera de Curtidores",
+      "Calle de Mira el Río Baja"
+    ]
+  },
+  "mercado-de-la-cebada": {
+    "scene": {
+      "es": "Las cubiertas curvas identifican el mercado desde la plaza. Dentro, compara los puestos de abastos con los de comida preparada.",
+      "en": "Curved roofs mark the market from the square. Inside, browse fresh produce and prepared food stalls.",
+      "zh": "从广场就能认出市场的弧形屋顶。进去可分别逛生鲜摊位和熟食摊位。"
+    },
+    "photography": {
+      "es": "En la plaza, sitúate frente a las cubiertas curvas para mostrar la silueta del mercado.",
+      "en": "In the square, face the curved rooflines to capture the market’s outline.",
+      "zh": "在广场上对准弧形屋顶取景，拍出市场的外部轮廓。"
+    },
+    "hours": {
+      "es": "Consulta los horarios del mercado. En los mercados cubiertos, cada puesto puede cerrar antes que el edificio.",
+      "en": "Check market hours. At indoor markets, individual stalls may close before the building.",
+      "zh": "先查市场开放时间。室内市场的单个摊位可能早于整座市场收摊。"
+    },
+    "price": {
+      "es": "El acceso al mercado es libre. Cada puesto fija sus precios.",
+      "en": "Market access is free. Individual vendors set their prices.",
+      "zh": "进入市场免费，各摊位自行定价。"
+    },
+    "stay": {
+      "es": "Busca alojamiento entre Ópera y La Latina si quieres combinar la plaza Mayor con un paseo por las calles que bajan hacia San Francisco el Grande.",
+      "en": "Stay between Ópera and La Latina to combine Plaza Mayor with the streets descending toward San Francisco el Grande.",
+      "zh": "想把马约尔广场和下坡通往大圣方济各圣殿的街道串在一起，可住在歌剧院与拉蒂纳之间。"
+    },
+    "source": "https://www.mercadodelacebada.com/mercado/",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Sal del metro La Latina hacia la plaza.",
+        "Haz primero una vuelta por los puestos de abastos y después elige si quieres quedarte para comer."
+      ],
+      "en": [
+        "Leave La Latina metro toward the square.",
+        "Browse the produce stalls before deciding whether to stay for food."
+      ],
+      "zh": [
+        "从拉蒂纳地铁站往广场走。",
+        "先逛一圈生鲜摊位，再决定在哪儿吃东西。"
+      ]
+    },
+    "summary": {
+      "es": "La venta de alimentos en la plaza precede al edificio cubierto del mercado actual.",
+      "en": "Food was sold in the square before the present indoor market was built.",
+      "zh": "在今天的室内市场建成前，广场上就有食品摊贩。"
+    },
+    "metro": "La Latina",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Metro La Latina",
+      "Plaza de la Cebada",
+      "Entrada del mercado"
+    ]
+  },
+  "templo-de-debod": {
+    "scene": {
+      "es": "Los portales de piedra marcan el eje del templo egipcio trasladado a Madrid; desde un lateral se aprecia la separación entre cada pieza.",
+      "en": "The stone gateways mark the axis of the Egyptian temple moved to Madrid. From the side, the gaps between them become clear.",
+      "zh": "这座埃及神庙迁建到马德里后，仍可沿石门看清原有轴线，从侧面能辨认各道石门的间距。"
+    },
+    "photography": {
+      "es": "Para una vista axial sitúate frente a las puertas. Al atardecer, gira después hacia el oeste para fotografiar el horizonte desde el mirador.",
+      "en": "Stand facing the gateways for the axial view. At sunset, turn west at the viewpoint for the skyline.",
+      "zh": "在石门正前方拍中轴。日落时再到观景处朝西拍天际线。"
+    },
+    "hours": {
+      "es": "De martes a domingo, de 10:00 a 20:00. Del 15 de junio al 15 de septiembre cierra a las 19:00. Último acceso 30 minutos antes del cierre.",
+      "en": "Tuesday to Sunday, 10:00–20:00. From 15 June to 15 September it closes at 19:00. Last admission is 30 minutes before closing.",
+      "zh": "周二至周日 10:00–20:00。6 月 15 日至 9 月 15 日提前至 19:00 关闭，最晚入内时间为闭馆前 30 分钟。"
+    },
+    "price": {
+      "es": "La entrada al templo es gratuita. Reserva un turno en el portal municipal si quieres entrar.",
+      "en": "Temple admission is free. Book a time on the city portal if you want to go inside.",
+      "zh": "神庙免费入内。想看内部，可在市政预约网站先选场次。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.madrid.es/portales/munimadrid/es/Templo-de-Debod/?idCapitulo=10135662&vgnextchannel=b634efff228fe410VgnVCM1000000c205a0aRCRD&vgnextfmt=default&vgnextoid=46caa0d03aa8b010VgnVCM100000d90ca8c0RCRD",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Plaza de España sube hacia Ferraz.",
+        "Mira las puertas primero de frente y después de lado, y deja el mirador occidental para el final del paseo."
+      ],
+      "en": [
+        "From Plaza de España, walk uphill toward Ferraz.",
+        "See the gateways head-on and then in profile, then finish at the western viewpoint."
+      ],
+      "zh": [
+        "从西班牙广场上坡往费拉斯街走。",
+        "先正面看石门，再移到侧面辨认间距，最后去西侧观景处。"
+      ]
+    },
+    "summary": {
+      "es": "Egipto donó el templo a España tras la campaña internacional de salvamento de monumentos de Nubia.",
+      "en": "Egypt gave the temple to Spain after the international campaign to save Nubian monuments.",
+      "zh": "在努比亚文物国际抢救行动之后，埃及将神庙赠予西班牙。"
+    },
+    "metro": "Plaza de España",
+    "heroAccess": {
+      "es": "Mar–dom desde las 10 h",
+      "en": "Tue–Sun from 10 am",
+      "zh": "周二至周日 10 时起"
+    },
+    "landmarks": [
+      "Plaza de España",
+      "Calle de Ferraz",
+      "Templo de Debod"
+    ]
+  },
+  "parque-del-oeste": {
+    "scene": {
+      "es": "El terreno desciende desde el paseo urbano hacia vaguadas arboladas; reserva fuerzas para la subida de vuelta.",
+      "en": "The ground drops from the city promenade into wooded hollows. Save some energy for the walk back uphill.",
+      "zh": "公园从城市步道一路下到绿荫谷地，回程上坡时记得留些体力。"
+    },
+    "photography": {
+      "es": "En un recodo del sendero, coloca la curva en primer plano y deja que la arboleda muestre el desnivel.",
+      "en": "At a bend, put the curving path in the foreground and let the trees show the change in level.",
+      "zh": "在步道转弯处把弯道放在前景，让树木的层次显出坡度。"
+    },
+    "hours": {
+      "es": "Consulta el horario y los avisos municipales antes de ir; el acceso puede cambiar por meteorología o mantenimiento.",
+      "en": "Check city opening hours and notices before going. Access can change for weather or maintenance.",
+      "zh": "出发前查市政开放时段和公告。天气或养护可能影响入口开放。"
+    },
+    "price": {
+      "es": "El paseo por el jardín es gratuito; los servicios tienen sus propias tarifas.",
+      "en": "Walking in the garden is free. Services have their own prices.",
+      "zh": "园内步行免费，园内服务另有收费。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/parque-del-oeste",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Entra desde Paseo de Moret y baja solo hasta la vaguada que quieras recorrer.",
+        "Para una vuelta más suave, termina cerca del paseo alto en vez de bajar todo el desnivel."
+      ],
+      "en": [
+        "Enter from Paseo de Moret and descend as far as the hollow you want to explore.",
+        "For an easier loop, finish near the upper promenade instead of descending the whole slope."
+      ],
+      "zh": [
+        "从莫雷特大道入园，沿坡走到想看的林地低处。",
+        "想少爬坡，可在高处步道附近折返，不必走完整段落差。"
+      ]
+    },
+    "summary": {
+      "es": "El parque ocupa el terreno en pendiente que separa el paseo de Rosales de la zona universitaria.",
+      "en": "The park occupies the sloping ground between the Rosales promenade and the university district.",
+      "zh": "公园利用罗萨莱斯步道与大学区之间的坡地展开。"
+    },
+    "metro": "Moncloa",
+    "heroAccess": {
+      "es": "Horarios del parque",
+      "en": "Park access hours",
+      "zh": "查看园区开放时段"
+    },
+    "landmarks": [
+      "Paseo del Pintor Rosales",
+      "Paseo de Moret",
+      "Avenida de Séneca"
+    ]
+  },
+  "plaza-de-espana": {
+    "scene": {
+      "es": "Don Quijote y Sancho están al pie del monumento a Cervantes; retrocede para incorporar los edificios altos del borde de la plaza.",
+      "en": "Don Quixote and Sancho stand below Cervantes. Step back to include the tall buildings around the square.",
+      "zh": "堂吉诃德与桑丘的铜像就在塞万提斯纪念碑下。往后退几步，可把广场边的高楼也纳入画面。"
+    },
+    "photography": {
+      "es": "Fotografía las figuras de don Quijote y Sancho desde un lateral para evitar que se tapen entre sí.",
+      "en": "Shoot Don Quixote and Sancho slightly from the side so the figures do not overlap.",
+      "zh": "略偏侧面拍堂吉诃德与桑丘，让两尊雕像各自留出轮廓。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_%28Madrid%29",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Baja desde Gran Vía hasta el monumento.",
+        "Después rodea el jardín para ver el conjunto con la Torre de Madrid antes de continuar por Bailén."
+      ],
+      "en": [
+        "Come down from Gran Vía to the monument.",
+        "Then circle the garden to see the whole ensemble with Torre de Madrid before continuing along Bailén."
+      ],
+      "zh": [
+        "从格兰大道走到纪念碑。",
+        "再绕过花园，把马德里塔和广场一起看过后，沿拜伦街继续。"
+      ]
+    },
+    "summary": {
+      "es": "La conexión peatonal hacia Bailén permite enlazar a pie la plaza con el entorno del Palacio Real.",
+      "en": "The pedestrian connection toward Bailén links the square with the Royal Palace district on foot.",
+      "zh": "沿拜伦街方向的步行连接，可从广场步行进入王宫街区。"
+    },
+    "metro": "Plaza de España",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Gran Vía",
+      "Monumento a Cervantes",
+      "Calle de Bailén"
+    ]
+  },
+  "palacio-de-liria": {
+    "scene": {
+      "es": "Las salas de la Casa de Alba reúnen pintura, mobiliario y archivos en el recorrido de una residencia histórica.",
+      "en": "The House of Alba’s rooms bring together paintings, furniture and archives inside a historic residence.",
+      "zh": "阿尔瓦家族的历史宅邸把绘画、家具和档案串在一条室内参观线上。"
+    },
+    "photography": {
+      "es": "Desde la acera pública de Princesa, busca una vista de la fachada a través de la verja sin bloquear el acceso.",
+      "en": "From the public pavement on Princesa, look through the railings for a façade view while leaving the entrance clear.",
+      "zh": "从公主街公共人行道隔着围栏找立面构图，给入口留出通道。"
+    },
+    "hours": {
+      "es": "Las visitas se organizan por sesiones. Elige un horario antes de desplazarte.",
+      "en": "Visits run in sessions. Choose a time before making the trip.",
+      "zh": "参观按场次安排，建议出发前选好时段。"
+    },
+    "price": {
+      "es": "Consulta la tarifa de la modalidad de visita que quieras reservar.",
+      "en": "Check the price for the tour type you plan to book.",
+      "zh": "预约前查所选导览类型的票价。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.palaciodeliria.com/contenido",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Plaza de España sigue Princesa hasta el número 20.",
+        "Llega con margen para la sesión reservada y orienta la visita alrededor de las colecciones que más te interesen."
+      ],
+      "en": [
+        "From Plaza de España, follow Princesa to number 20.",
+        "Allow time before the booked session and focus on the collections that interest you most."
+      ],
+      "zh": [
+        "从西班牙广场沿公主街走到20号。",
+        "给预约场次留出入场时间，进宫后按自己感兴趣的藏品安排注意力。"
+      ]
+    },
+    "summary": {
+      "es": "El palacio alberga las colecciones reunidas por generaciones de la Casa de Alba.",
+      "en": "The palace holds collections assembled by generations of the House of Alba.",
+      "zh": "宫内收藏由阿尔瓦家族几代人陆续积累。"
+    },
+    "metro": "Ventura Rodríguez",
+    "heroAccess": {
+      "es": "Visitas por sesiones",
+      "en": "Timed visits",
+      "zh": "分场次参观"
+    },
+    "landmarks": [
+      "Plaza de España",
+      "Calle de la Princesa",
+      "Palacio de Liria"
+    ]
+  },
+  "museo-cerralbo": {
+    "scene": {
+      "es": "La escalera de honor y el salón de baile ayudan a entender cómo se recibía a los invitados en la casa del marqués.",
+      "en": "The ceremonial staircase and ballroom show how the marquis’s household received guests.",
+      "zh": "从礼仪楼梯和舞厅，可以看出侯爵宅邸当年怎样接待宾客。"
+    },
+    "photography": {
+      "es": "Desde la esquina de Ferraz y Ventura Rodríguez puedes encuadrar la esquina del palacio y sus dos fachadas.",
+      "en": "From Ferraz and Ventura Rodríguez, frame the palace corner and both façades.",
+      "zh": "在费拉斯街与文图拉·罗德里格斯街交角，可把宅邸转角和两侧外墙一起拍下。"
+    },
+    "hours": {
+      "es": "Consulta el horario de la sede y el último acceso. Comprueba también el calendario de festivos.",
+      "en": "Check museum hours, last admission and the public holiday calendar.",
+      "zh": "请查场馆开放时段、最晚入场时间和节假日日历。"
+    },
+    "price": {
+      "es": "Consulta la entrada general, las reducciones y las franjas gratuitas en el enlace de visita.",
+      "en": "See the visit link for standard, reduced and free admission.",
+      "zh": "普通票、优惠票和免费时段请查参观链接。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.cultura.gob.es/mcerralbo/visita/horariosytarifas.html",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Entra por Ventura Rodríguez y sigue la secuencia de escalera y salones.",
+        "Detente en el salón de baile para ver cómo los espejos multiplican la luz."
+      ],
+      "en": [
+        "Enter on Ventura Rodríguez and follow the staircase and reception rooms.",
+        "Pause in the ballroom to see how the mirrors multiply the light."
+      ],
+      "zh": [
+        "从文图拉·罗德里格斯街进入，沿楼梯与会客厅的顺序看。",
+        "到舞厅停一停，观察镜面怎样延展光线。"
+      ]
+    },
+    "summary": {
+      "es": "El museo conserva la colección del marqués de Cerralbo en el propio palacio donde vivió.",
+      "en": "The museum preserves the Marquis of Cerralbo’s collection in the palace where he lived.",
+      "zh": "博物馆在塞拉尔博侯爵原来的住处展示他的收藏。"
+    },
+    "metro": "Ventura Rodríguez",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Plaza de España",
+      "Calle de Ferraz",
+      "Calle de Ventura Rodríguez"
+    ]
+  },
+  "campo-del-moro": {
+    "scene": {
+      "es": "El eje del jardín asciende hacia la fachada occidental del Palacio Real. La perspectiva completa se aprecia desde la cota baja.",
+      "en": "The garden’s main axis climbs toward the Royal Palace’s west front. The full perspective is clearest from the lower level.",
+      "zh": "花园中轴向上通往王宫西立面，从低处才容易看清完整的纵深。"
+    },
+    "photography": {
+      "es": "Cerca del acceso bajo, coloca el paseo central en el centro del encuadre y deja la fachada real al fondo.",
+      "en": "Near the lower entrance, centre the main walk in the frame with the palace at the far end.",
+      "zh": "在低处入口附近，把中央步道放在画面中线，远端留给王宫立面。"
+    },
+    "hours": {
+      "es": "Consulta el calendario de Patrimonio Nacional. La entrada está sujeta a las condiciones meteorológicas y a los avisos del jardín.",
+      "en": "Check the Patrimonio Nacional calendar. Access depends on weather and garden notices.",
+      "zh": "请查国家遗产管理局的日历。花园开放受天气及现场公告影响。"
+    },
+    "price": {
+      "es": "El acceso a los jardines es gratuito.",
+      "en": "Garden admission is free.",
+      "zh": "花园免费开放。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.patrimonionacional.es/visita/jardines-del-campo-del-moro",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Entra desde Virgen del Puerto para empezar abajo.",
+        "Mira primero el eje hacia el palacio y después toma un sendero lateral si quieres caminar entre árboles."
+      ],
+      "en": [
+        "Enter from Virgen del Puerto to start on the lower ground.",
+        "See the main axis toward the palace first, then choose a side path if you want a walk among the trees."
+      ],
+      "zh": [
+        "从圣母港大道入口进入，从低处开始。",
+        "先顺中轴看王宫，再挑一条侧径走进林荫。"
+      ]
+    },
+    "summary": {
+      "es": "Los jardines ocupan la ladera occidental del Palacio Real, hacia el Manzanares.",
+      "en": "The gardens cover the Royal Palace’s western slope toward the Manzanares.",
+      "zh": "花园位于王宫面向曼萨纳雷斯河的西坡。"
+    },
+    "metro": "Príncipe Pío",
+    "heroAccess": {
+      "es": "Horarios de Patrimonio Nacional",
+      "en": "Patrimonio Nacional hours",
+      "zh": "按国家遗产管理局时段开放"
+    },
+    "landmarks": [
+      "Cuesta de San Vicente",
+      "Paseo de la Virgen del Puerto",
+      "Paseo central del jardín"
+    ]
+  },
+  "puente-de-segovia": {
+    "scene": {
+      "es": "Desde el paseo bajo del Manzanares se ven los arcos de granito; en el tablero cambia la perspectiva hacia la ciudad.",
+      "en": "The low riverside path reveals the granite arches. From the bridge deck, the view turns back toward the city.",
+      "zh": "沿曼萨纳雷斯河低处步道可看花岗岩桥拱，走上桥面则能回望城区。"
+    },
+    "photography": {
+      "es": "Desde el paseo del río, retrata varios arcos en diagonal con el Manzanares en primer plano.",
+      "en": "From the riverside path, frame several arches diagonally with the Manzanares in the foreground.",
+      "zh": "从河边步道斜拍几道桥拱，在前景留一段曼萨纳雷斯河。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.esmadrid.com/en/tourist-information/puente-segovia",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Calle de Segovia camina sobre el puente.",
+        "Luego baja al paseo del río por un acceso peatonal para comparar el tablero y los arcos."
+      ],
+      "en": [
+        "Walk across from Calle de Segovia.",
+        "Then use a pedestrian access to the riverside path to compare the deck with the arches beneath."
+      ],
+      "zh": [
+        "从塞哥维亚街走上桥。",
+        "再由步行入口下到河边，分别看桥面和桥拱。"
+      ]
+    },
+    "summary": {
+      "es": "El puente histórico cruza el Manzanares en el antiguo camino hacia Segovia.",
+      "en": "The historic bridge crosses the Manzanares on the old road toward Segovia.",
+      "zh": "这座古桥在旧塞哥维亚大道上跨过曼萨纳雷斯河。"
+    },
+    "metro": "Puerta del Ángel",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Calle de Segovia",
+      "Tablero del puente",
+      "Madrid Río"
+    ]
+  },
+  "san-antonio-de-la-florida": {
+    "scene": {
+      "es": "Las dos ermitas parecen gemelas desde fuera. En la histórica se conservan los frescos y la tumba de Goya.",
+      "en": "The two chapels look like twins from outside. The historic one holds Goya’s frescoes and tomb.",
+      "zh": "两座礼拜堂从外观看像孪生建筑，戈雅的壁画和墓位于历史礼拜堂内。"
+    },
+    "photography": {
+      "es": "Desde el borde peatonal de la glorieta, busca un ángulo donde se distingan las dos ermitas.",
+      "en": "From the pedestrian edge of the square, find an angle that separates the twin chapels.",
+      "zh": "在广场外围步行区找一个角度，让两座礼拜堂的轮廓分开。"
+    },
+    "hours": {
+      "es": "Comprueba el calendario municipal y el último acceso, especialmente los lunes y festivos.",
+      "en": "Check the city calendar and last admission, especially on Mondays and public holidays.",
+      "zh": "请查市政开放日历及最晚入场时间，尤其是周一和节假日。"
+    },
+    "price": {
+      "es": "La entrada general es gratuita. Comprueba si se requiere reserva para la actividad que elijas.",
+      "en": "General admission is free. Check whether your activity requires a booking.",
+      "zh": "基本参观免费，所选活动是否需预约请看公告。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/ermita-de-san-antonio-de-la-florida",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Príncipe Pío sigue el Paseo de la Florida hasta las dos ermitas.",
+        "Identifica el acceso del museo antes de entrar a ver los frescos de Goya."
+      ],
+      "en": [
+        "From Príncipe Pío, follow Paseo de la Florida to the twin chapels.",
+        "Identify the museum entrance before going inside to see Goya’s frescoes."
+      ],
+      "zh": [
+        "从王子山站沿佛罗里达大道走到两座礼拜堂。",
+        "先认准博物馆入口，再进去看戈雅壁画。"
+      ]
+    },
+    "summary": {
+      "es": "Goya pintó la cúpula de la ermita y su tumba se encuentra en el templo histórico.",
+      "en": "Goya painted the chapel dome, and his tomb is inside the historic chapel.",
+      "zh": "礼拜堂穹顶由戈雅绘制，他的墓也在这座历史礼拜堂内。"
+    },
+    "metro": "Príncipe Pío",
+    "heroAccess": {
+      "es": "Consulta el calendario municipal",
+      "en": "See the city calendar",
+      "zh": "查看市政开放日历"
+    },
+    "landmarks": [
+      "Príncipe Pío",
+      "Paseo de la Florida",
+      "Ermita de San Antonio de la Florida"
+    ]
+  },
+  "madrid-rio": {
+    "scene": {
+      "es": "Puente del Rey es un punto claro para entrar al parque y seguir la ribera hacia el Puente de Segovia.",
+      "en": "Puente del Rey is a clear entry point for following the riverbank toward Segovia Bridge.",
+      "zh": "从国王桥进入河岸公园，沿河往南就能串到塞哥维亚桥。"
+    },
+    "photography": {
+      "es": "Desde el Puente del Rey, apunta río abajo para incluir la ribera y la curva del agua.",
+      "en": "From Puente del Rey, shoot downstream to include the riverside path and bend in the water.",
+      "zh": "在国王桥朝下游拍，把滨河步道和河道转折一并收入画面。"
+    },
+    "hours": {
+      "es": "Consulta el horario y los avisos municipales antes de ir; el acceso puede cambiar por meteorología o mantenimiento.",
+      "en": "Check city opening hours and notices before going. Access can change for weather or maintenance.",
+      "zh": "出发前查市政开放时段和公告。天气或养护可能影响入口开放。"
+    },
+    "price": {
+      "es": "El paseo por el jardín es gratuito; los servicios tienen sus propias tarifas.",
+      "en": "Walking in the garden is free. Services have their own prices.",
+      "zh": "园内步行免费，园内服务另有收费。"
+    },
+    "stay": {
+      "es": "Plaza de España funciona para un paseo por la parte alta. Príncipe Pío reduce la subida si tu plan gira en torno al Manzanares.",
+      "en": "Plaza de España works well for the upper part of the walk. Príncipe Pío cuts the uphill section if you plan to spend time by the Manzanares.",
+      "zh": "主要逛高处街区可住西班牙广场。若重心是曼萨纳雷斯河岸，住王子山站附近可少走上坡。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/madrid-rio",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Cruza hacia el Puente del Rey desde Príncipe Pío.",
+        "Toma el paseo hacia el sur y usa el Puente de Segovia como punto de giro para una vuelta corta."
+      ],
+      "en": [
+        "Approach Puente del Rey from Príncipe Pío.",
+        "Follow the river south and use Segovia Bridge as the turnaround for a short loop."
+      ],
+      "zh": [
+        "从王子山站走到国王桥，沿河向南。",
+        "想走短程，可在塞哥维亚桥折返。"
+      ]
+    },
+    "summary": {
+      "es": "El parque recuperó la ribera del Manzanares para paseos y estancias tras el soterramiento de la M-30.",
+      "en": "The park reclaimed the Manzanares riverbank for walking and recreation after the M-30 was moved underground.",
+      "zh": "M-30公路转入地下后，曼萨纳雷斯河岸重新成为散步和休憩空间。"
+    },
+    "metro": "Príncipe Pío",
+    "heroAccess": {
+      "es": "Horarios del parque",
+      "en": "Park access hours",
+      "zh": "查看园区开放时段"
+    },
+    "landmarks": [
+      "Príncipe Pío",
+      "Puente del Rey",
+      "Paseo de ribera"
+    ]
+  },
+  "museo-del-prado": {
+    "scene": {
+      "es": "Si el tiempo es corto, organiza las salas alrededor de Las meninas de Velázquez y el Jardín de las delicias del Bosco.",
+      "en": "For a short visit, build your route around Velázquez’s Las Meninas and Bosch’s Garden of Earthly Delights.",
+      "zh": "时间紧时，可以围绕委拉斯开兹的《宫娥》和博斯的《人间乐园》安排展厅顺序。"
+    },
+    "photography": {
+      "es": "Desde el paseo del Prado, frente a la estatua de Velázquez, encuadra el pórtico clásico con la escalera en primer plano.",
+      "en": "From Paseo del Prado opposite the Velázquez statue, frame the classical portico with the steps in front.",
+      "zh": "在普拉多大道与委拉斯开兹雕像相对的位置拍古典柱廊，把台阶留作前景。"
+    },
+    "hours": {
+      "es": "De lunes a sábado, de 10:00 a 20:00. Domingos y festivos, de 10:00 a 19:00. Consulta las excepciones del calendario antes de comprar.",
+      "en": "Monday to Saturday, 10:00–20:00. Sundays and public holidays, 10:00–19:00. Check calendar exceptions before buying a ticket.",
+      "zh": "周一至周六 10:00–20:00，周日和节假日 10:00–19:00。购票前请核对特殊日期。"
+    },
+    "price": {
+      "es": "La entrada general y el acceso gratuito en franjas concretas se publican en el portal de visita.",
+      "en": "The visit portal lists general admission and scheduled free entry.",
+      "zh": "普通票和定时免费入场安排均在参观网站公布。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.museodelprado.es/visita-el-museo",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Neptuno camina hasta el edificio Villanueva.",
+        "Comprueba qué puerta indica tu entrada y elige dos o tres salas para empezar, así evitas cruzar el museo varias veces."
+      ],
+      "en": [
+        "Walk from Neptune to the Villanueva Building.",
+        "Check the door on your ticket and choose two or three galleries to start so you can avoid repeatedly crossing the museum."
+      ],
+      "zh": [
+        "从海神喷泉走到比利亚努埃瓦楼，按门票标注找入口。",
+        "先选两三间展厅，省去在馆内来回穿行。"
+      ]
+    },
+    "summary": {
+      "es": "El edificio Villanueva da al paseo del Prado y forma el núcleo histórico del museo.",
+      "en": "The Villanueva Building faces Paseo del Prado and forms the historic core of the museum.",
+      "zh": "比利亚努埃瓦楼面向普拉多大道，是博物馆的历史核心。"
+    },
+    "metro": "Estación del Arte",
+    "heroAccess": {
+      "es": "Lun–sáb 10–20 h · Dom 10–19 h",
+      "en": "Mon–Sat 10–20 · Sun 10–19",
+      "zh": "周一至周六 10–20 时 · 周日 10–19 时"
+    },
+    "landmarks": [
+      "Plaza de Neptuno",
+      "Paseo del Prado",
+      "Puerta de los Jerónimos"
+    ]
+  },
+  "real-jardin-botanico": {
+    "scene": {
+      "es": "Las terrazas ordenan el paseo en niveles. Las etiquetas permiten comparar especies contiguas incluso fuera de la época de floración.",
+      "en": "Terraces organise the garden into levels. Labels let you compare neighbouring species even outside flowering season.",
+      "zh": "植物园沿台地分层。即使错过花期，也能读植物标签比较相邻品种。"
+    },
+    "photography": {
+      "es": "En un cruce de terrazas, encuadra un sendero recto con un parterre a cada lado.",
+      "en": "At a terrace junction, frame a straight path with a planting bed on either side.",
+      "zh": "在台地小径交叉处取景，让笔直的小路夹在两侧花坛之间。"
+    },
+    "hours": {
+      "es": "La hora de cierre cambia con la estación. Consulta el horario del jardín para la fecha de tu paseo.",
+      "en": "Closing time changes with the season. Check the garden’s hours for your date.",
+      "zh": "闭园时间随季节变化，请查出游当天的开放时段。"
+    },
+    "price": {
+      "es": "Consulta las tarifas de acceso y las condiciones de las actividades en la web del jardín.",
+      "en": "See the garden website for admission prices and activity conditions.",
+      "zh": "园方网站公布入场票价和活动参加条件。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/real-jardin-botanico",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Entra por Plaza de Murillo y recorre las terrazas de abajo arriba.",
+        "En cada nivel compara las etiquetas de dos plantas antes de subir al siguiente."
+      ],
+      "en": [
+        "Enter at Plaza de Murillo and work uphill through the terraces.",
+        "At each level, compare two plant labels before moving on."
+      ],
+      "zh": [
+        "从穆里略广场入园，由下而上看各层台地。",
+        "每到一层，可以先选两种植物对照铭牌再继续上行。"
+      ]
+    },
+    "summary": {
+      "es": "El jardín fue trasladado en época de Carlos III al entorno del paseo del Prado.",
+      "en": "The garden moved to the Paseo del Prado area during the reign of Charles III.",
+      "zh": "植物园在查理三世统治时期迁至普拉多大道一带。"
+    },
+    "metro": "Estación del Arte",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Paseo del Prado",
+      "Plaza de Murillo",
+      "Terrazas del jardín"
+    ]
+  },
+  "museo-reina-sofia": {
+    "scene": {
+      "es": "Las torres de ascensores de vidrio identifican Sabatini, el antiguo hospital donde se visita el Guernica de Picasso.",
+      "en": "Glass lift towers identify Sabatini, the former hospital where Picasso’s Guernica is displayed.",
+      "zh": "玻璃电梯塔标出了由旧医院改建的萨巴蒂尼楼，毕加索的《格尔尼卡》在这里展出。"
+    },
+    "photography": {
+      "es": "Desde la Plaza de Juan Goytisolo, encuadra las torres de vidrio con el antiguo hospital detrás.",
+      "en": "From Plaza de Juan Goytisolo, frame the glass towers against the former hospital.",
+      "zh": "在胡安·戈伊蒂索洛广场拍玻璃塔，背景留给旧医院立面。"
+    },
+    "hours": {
+      "es": "Consulta el horario de la sede principal y qué salas abren el día de tu visita.",
+      "en": "Check main-site hours and which galleries open on your visit date.",
+      "zh": "请确认主馆开放时段以及当天开放的展厅。"
+    },
+    "price": {
+      "es": "Entrada general de 12 €, con acceso a las colecciones y a las exposiciones temporales. La franja gratuita también requiere entrada.",
+      "en": "General admission is €12 and includes the collections and temporary exhibitions. Free hours still require a ticket.",
+      "zh": "普通票 12 欧元，包含馆藏和临展。免费时段也须领取入场票。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.museoreinasofia.es/visita/horarios-tarifas/",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Llega por Santa Isabel y localiza Sabatini por los ascensores de vidrio.",
+        "Si vas por el Guernica, consulta su sala y el recorrido disponible antes de añadir Nouvel."
+      ],
+      "en": [
+        "Approach along Santa Isabel and find Sabatini by its glass elevators.",
+        "If you are here for Guernica, check its gallery and the available route before adding Nouvel."
+      ],
+      "zh": [
+        "沿圣伊莎贝尔街走，用玻璃电梯塔辨认萨巴蒂尼楼。",
+        "若主要看《格尔尼卡》，先确认展厅与参观路线，再决定是否继续走努维尔楼。"
+      ]
+    },
+    "summary": {
+      "es": "El antiguo hospital de Sabatini y la ampliación de Nouvel ofrecen dos ejemplos distintos de arquitectura museística.",
+      "en": "The former hospital in Sabatini and Nouvel’s extension offer two distinct examples of museum architecture.",
+      "zh": "萨巴蒂尼旧医院和努维尔扩建楼，展示了两种不同的博物馆建筑做法。"
+    },
+    "metro": "Estación del Arte",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Calle de Atocha",
+      "Plaza de Juan Goytisolo",
+      "Edificio Sabatini"
+    ]
+  },
+  "caixaforum-madrid": {
+    "scene": {
+      "es": "La antigua central eléctrica parece suspendida sobre el acceso. El jardín vertical del muro vecino contrasta con el ladrillo.",
+      "en": "The former power station seems to float above the entrance. The neighbouring vertical garden contrasts with its brickwork.",
+      "zh": "旧发电站好像悬在入口上方，邻墙的垂直花园与砖墙形成鲜明对比。"
+    },
+    "photography": {
+      "es": "Desde la plaza, gira el encuadre para incluir a la vez el muro vegetal y el ladrillo suspendido.",
+      "en": "From the plaza, turn the camera to include the green wall and floating brickwork together.",
+      "zh": "在小广场转动取景角度，把植物墙和悬空的砖楼一起拍下。"
+    },
+    "hours": {
+      "es": "Consulta el horario de la exposición o actividad que te interese antes de salir.",
+      "en": "Check the hours of your chosen exhibition or activity before setting out.",
+      "zh": "出发前查看所选展览或活动的开放时间。"
+    },
+    "price": {
+      "es": "El precio depende de la exposición o actividad. La plaza de acceso se ve desde el paseo.",
+      "en": "Admission depends on the exhibition or activity. The entrance plaza can be seen from the promenade.",
+      "zh": "展览或活动各有票价。从大道上即可看到入口广场。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://caixaforum.org/es/madrid/info-centro",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde el paseo del Prado detente frente al jardín vertical.",
+        "Después baja a la plaza cubierta bajo el edificio y entra por la escalera del centro cultural."
+      ],
+      "en": [
+        "Pause at the vertical garden from Paseo del Prado.",
+        "Then go down into the covered plaza beneath the building and take the cultural centre’s entrance stairs."
+      ],
+      "zh": [
+        "从普拉多大道先看垂直花园。",
+        "再下到建筑底下的有顶广场，从文化中心的楼梯入内。"
+      ]
+    },
+    "summary": {
+      "es": "El centro cultural ocupa la antigua Central Eléctrica del Mediodía, adaptada por Herzog & de Meuron.",
+      "en": "The cultural centre occupies the former Mediodía power station, adapted by Herzog & de Meuron.",
+      "zh": "文化中心由赫尔佐格与德梅隆在原梅迪奥迪亚发电站基础上改建。"
+    },
+    "metro": "Estación del Arte",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Paseo del Prado",
+      "Jardín vertical",
+      "Acceso bajo el edificio"
+    ]
+  },
+  "puerta-de-alcala": {
+    "scene": {
+      "es": "Los relieves cambian de una cara a otra. Usa los cruces señalizados para comparar el lado de Alcalá y el lado del Retiro.",
+      "en": "The reliefs differ on each side. Use marked crossings to compare the Alcalá and Retiro faces.",
+      "zh": "城门两面的浮雕不同。利用标记过的斑马线，到阿尔卡拉街和丽池公园两侧分别观看。"
+    },
+    "photography": {
+      "es": "Desde la acera del Retiro, espera a que tengas una vista despejada de los cinco vanos antes de encuadrar.",
+      "en": "From the Retiro pavement, wait for a clear view of all five openings before framing the gate.",
+      "zh": "在丽池公园侧的人行道等视线开阔，再把五个开口完整拍入画面。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.madridcitytourism.com/puntos-de-interes/puerta-de-alcala",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Llega por Alcalá y usa los cruces señalizados de la plaza.",
+        "Compara el relieve de cada cara y termina en la entrada del Retiro."
+      ],
+      "en": [
+        "Arrive along Alcalá and use the square’s marked crossings.",
+        "Compare the reliefs on each face, then finish at the Retiro entrance."
+      ],
+      "zh": [
+        "沿阿尔卡拉街抵达，从广场的标记路口过街。",
+        "对比城门两面的浮雕，最后走到丽池公园入口。"
+      ]
+    },
+    "summary": {
+      "es": "Francesco Sabatini diseñó la puerta para Carlos III en el siglo XVIII.",
+      "en": "Francesco Sabatini designed the gate for Charles III in the eighteenth century.",
+      "zh": "弗朗切斯科·萨巴蒂尼在十八世纪为查理三世设计了这座城门。"
+    },
+    "metro": "Retiro",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Calle de Alcalá",
+      "Plaza de la Independencia",
+      "Acera de la Puerta de la Independencia"
+    ]
+  },
+  "museo-naval": {
+    "scene": {
+      "es": "La carta de Juan de la Cosa y las maquetas permiten pasar de la navegación en mapa a la construcción de los barcos.",
+      "en": "Juan de la Cosa’s chart and the ship models connect navigation on paper with the vessels themselves.",
+      "zh": "从胡安·德拉科萨的海图看到船模，可以把纸面上的航行和真实船只的构造联系起来。"
+    },
+    "photography": {
+      "es": "Desde el paseo del Prado, encuadra el rótulo del museo con la fachada de la Armada.",
+      "en": "From Paseo del Prado, frame the museum sign with the Navy building’s façade.",
+      "zh": "从普拉多大道把博物馆标字和海军大楼立面一并拍下。"
+    },
+    "hours": {
+      "es": "Consulta el horario y las condiciones de acceso de la Armada antes de la visita.",
+      "en": "Check the Navy’s published hours and admission rules before visiting.",
+      "zh": "参观前请查西班牙海军公布的时段及入场规定。"
+    },
+    "price": {
+      "es": "Consulta en la ficha oficial las condiciones de entrada y de las visitas guiadas.",
+      "en": "See the official visitor information for admission and guided tours.",
+      "zh": "入馆及参加导览的办法请查官方参观页面。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-es/01cienciamuseo--01visita",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Cibeles baja por el paseo del Prado hasta la entrada.",
+        "Dedica una parte de la visita a las cartas y otra a las maquetas para ver cómo se trasladaban las rutas al mar."
+      ],
+      "en": [
+        "Walk down Paseo del Prado from Cibeles to the entrance.",
+        "Spend part of your visit on the charts and part on the ship models to connect mapped routes with voyages at sea."
+      ],
+      "zh": [
+        "从西贝莱斯沿普拉多大道走到入口。",
+        "参观时把海图和船模连着看，理解图上的航线是怎样由船只完成的。"
+      ]
+    },
+    "summary": {
+      "es": "El museo reúne cartografía, instrumentos y objetos que documentan la historia naval española.",
+      "en": "The museum brings together charts, instruments and objects documenting Spain’s naval history.",
+      "zh": "馆内的海图、仪器和文物共同记录西班牙海军史。"
+    },
+    "metro": "Banco de España",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Plaza de Cibeles",
+      "Paseo del Prado",
+      "Entrada del Museo Naval"
+    ]
+  },
+  "real-observatorio-de-madrid": {
+    "scene": {
+      "es": "El edificio de Villanueva ocupa una cota alta junto al Retiro. La réplica del telescopio de Herschel da escala a la astronomía del siglo XVIII.",
+      "en": "Villanueva’s building occupies higher ground by Retiro. The Herschel telescope replica shows the scale of eighteenth-century astronomy.",
+      "zh": "比利亚努埃瓦设计的天文台位于丽池公园旁的高处。赫歇尔望远镜复制品让十八世纪天文设备的尺度一目了然。"
+    },
+    "photography": {
+      "es": "Desde el espacio público, busca un ángulo libre hacia la parte alta. Dentro del recinto, sigue las indicaciones de la visita para fotografiar.",
+      "en": "From public ground, look for a clear angle toward the upper site. Inside, follow the tour’s photography instructions.",
+      "zh": "从公共街道往高处找无遮挡的角度。进入院内后，依导览要求拍摄。"
+    },
+    "hours": {
+      "es": "El recorrido interior es guiado. Consulta el calendario de sesiones para reservar plaza.",
+      "en": "The interior visit is guided. Check the session calendar to reserve a place.",
+      "zh": "内部采用导览方式参观，请查场次日历预约名额。"
+    },
+    "price": {
+      "es": "El IGN publica las tarifas de la visita y sus reducciones.",
+      "en": "The IGN publishes tour prices and reductions.",
+      "zh": "西班牙国家地理研究所公布导览票价及优惠。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.01.ign.es/web/ign/portal/visitas-al-real-observatorio-de-madrid",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde el entorno de Atocha entra en Alfonso XII y sigue hasta el acceso de la visita.",
+        "Deja tiempo para el ascenso y para llegar antes de la sesión."
+      ],
+      "en": [
+        "From the Atocha area, take Alfonso XII to the visitor entrance.",
+        "Allow time for the uphill walk and arrive before the guided session."
+      ],
+      "zh": [
+        "从阿托查一带走上阿方索十二世街到参观入口。",
+        "给上坡和导览报到预留时间。"
+      ]
+    },
+    "summary": {
+      "es": "El observatorio conserva instrumentos que documentan la historia de la astronomía y la geodesia en España.",
+      "en": "The observatory preserves instruments documenting Spain’s history of astronomy and geodesy.",
+      "zh": "天文台保留的仪器记录着西班牙的天文学与大地测量史。"
+    },
+    "metro": "Atocha",
+    "heroAccess": {
+      "es": "Visita guiada por sesiones",
+      "en": "Timed guided tours",
+      "zh": "分场次导览"
+    },
+    "landmarks": [
+      "Paseo de la Infanta Isabel",
+      "Calle de Alfonso XII",
+      "Acceso del observatorio"
+    ]
+  },
+  "estanque-grande-del-retiro": {
+    "scene": {
+      "es": "Desde la orilla occidental se abarca la columnata del monumento a Alfonso XII con el agua delante.",
+      "en": "The western bank frames Alfonso XII’s colonnade with open water in the foreground.",
+      "zh": "从大湖西岸可把阿方索十二世纪念碑的柱廊和湖面放进同一画面。"
+    },
+    "photography": {
+      "es": "Desde la orilla oeste, deja suficiente agua en primer plano para recoger el reflejo de la columnata.",
+      "en": "From the west bank, keep enough water in the foreground to catch the colonnade’s reflection.",
+      "zh": "从西岸取景，给前景留足水面，把柱廊倒影带进画面。"
+    },
+    "hours": {
+      "es": "Consulta el horario y los avisos municipales antes de ir; el acceso puede cambiar por meteorología o mantenimiento.",
+      "en": "Check city opening hours and notices before going. Access can change for weather or maintenance.",
+      "zh": "出发前查市政开放时段和公告。天气或养护可能影响入口开放。"
+    },
+    "price": {
+      "es": "El paseo por el jardín es gratuito; los servicios tienen sus propias tarifas.",
+      "en": "Walking in the garden is free. Services have their own prices.",
+      "zh": "园内步行免费，园内服务另有收费。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Estanque_Grande_del_Buen_Retiro",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Entra por la Puerta de la Independencia y sigue el Paseo de Colombia al agua.",
+        "Recorre la orilla oeste para ver el monumento de frente y continúa hacia el embarcadero si quieres alquilar una barca."
+      ],
+      "en": [
+        "Enter through Puerta de la Independencia and follow Paseo de Colombia to the water.",
+        "Walk the west bank to face the monument, then continue to the boathouse if you want to hire a boat."
+      ],
+      "zh": [
+        "从独立门进园，沿哥伦比亚步道走到水边。",
+        "沿西岸正看纪念碑，想划船再往码头走。"
+      ]
+    },
+    "summary": {
+      "es": "El estanque formaba parte del conjunto del Buen Retiro antes de convertirse en un lugar de paseo público.",
+      "en": "The pond belonged to the Buen Retiro grounds before becoming a public destination.",
+      "zh": "大湖原属于布恩丽池园林，后来成为公众休闲游览的地点。"
+    },
+    "metro": "Retiro",
+    "heroAccess": {
+      "es": "Horarios del parque",
+      "en": "Park access hours",
+      "zh": "查看园区开放时段"
+    },
+    "landmarks": [
+      "Puerta de la Independencia",
+      "Paseo de Colombia",
+      "Orilla frente al monumento a Alfonso XII"
+    ]
+  },
+  "mercado-de-san-anton": {
+    "scene": {
+      "es": "El mercado reúne compra de producto fresco y puestos para comer. Recorre las plantas antes de elegir dónde sentarte.",
+      "en": "The market combines fresh produce with places to eat. Browse the floors before choosing a seat.",
+      "zh": "市场既有卖生鲜的摊位，也有即食餐饮。可以先逛几层再决定坐哪家。"
+    },
+    "photography": {
+      "es": "Desde Augusto Figueroa, toma la fachada con el nombre del mercado visible. Para fotografiar un puesto de cerca, pide permiso al vendedor.",
+      "en": "From Augusto Figueroa, capture the façade with the market name visible. Ask the vendor before photographing a stall up close.",
+      "zh": "从奥古斯托·菲格罗亚街拍带市场招牌的立面。想近拍摊位，可先问摊主。"
+    },
+    "hours": {
+      "es": "Consulta los horarios del mercado. En los mercados cubiertos, cada puesto puede cerrar antes que el edificio.",
+      "en": "Check market hours. At indoor markets, individual stalls may close before the building.",
+      "zh": "先查市场开放时间。室内市场的单个摊位可能早于整座市场收摊。"
+    },
+    "price": {
+      "es": "El acceso al mercado es libre. Cada puesto fija sus precios.",
+      "en": "Market access is free. Individual vendors set their prices.",
+      "zh": "进入市场免费，各摊位自行定价。"
+    },
+    "stay": {
+      "es": "Tribunal es una base para los museos de Fuencarral. Al este, Chueca facilita el regreso a pie desde Hortaleza y el mercado de San Antón.",
+      "en": "Tribunal is a base for the Fuencarral museums. Further east, Chueca makes the walk back from Hortaleza and San Antón Market simple.",
+      "zh": "游丰卡拉尔街的博物馆，可以住 Tribunal 站附近。往东住丘埃卡，便于从奥塔莱萨街或圣安东市场步行回来。"
+    },
+    "source": "https://www.mercadosananton.com/",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Desde la plaza de Chueca baja a Augusto Figueroa.",
+        "Empieza por los puestos de producto fresco y sube después a las plantas de restauración."
+      ],
+      "en": [
+        "From Plaza de Chueca, walk to Augusto Figueroa.",
+        "Start at the fresh produce stalls before heading upstairs to the food counters."
+      ],
+      "zh": [
+        "从丘埃卡广场走到奥古斯托·菲格罗亚街。",
+        "先看生鲜摊，再上楼逛餐饮区。"
+      ]
+    },
+    "summary": {
+      "es": "El mercado de barrio convive con la oferta gastronómica en el mismo edificio de Chueca.",
+      "en": "The neighbourhood market shares one Chueca building with food counters and places to eat.",
+      "zh": "在丘埃卡同一座楼里，社区市场与餐饮摊位并存。"
+    },
+    "metro": "Chueca",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Plaza de Chueca",
+      "Calle de Augusto Figueroa",
+      "Entrada del mercado"
+    ]
+  },
+  "san-antonio-de-los-alemanes": {
+    "scene": {
+      "es": "El interior elíptico concentra la visita: siguiendo los frescos desde el muro hasta la bóveda se entiende la continuidad de la pintura.",
+      "en": "The oval interior is the focus. Follow the frescoes from the wall into the vault to see the uninterrupted painting scheme.",
+      "zh": "椭圆形内厅是看点，视线沿墙上的壁画一直抬到穹顶，就能看出绘画如何连成一体。"
+    },
+    "photography": {
+      "es": "Si se permite fotografiar en la visita, sitúate junto al eje del templo para incluir el altar y el arranque de la bóveda.",
+      "en": "If the visit allows photography, stand near the church’s central axis to include the altar and the base of the vault.",
+      "zh": "参观时若允许拍照，可站在教堂中轴附近，同时拍到祭坛和穹顶起拱的位置。"
+    },
+    "hours": {
+      "es": "Consulta la franja de visita cultural antes de ir y respeta las celebraciones en curso.",
+      "en": "Check cultural visiting hours in advance and give worshippers space during services.",
+      "zh": "先核对文化参观时段，礼拜期间为参加者留出空间。"
+    },
+    "price": {
+      "es": "Consulta las condiciones de la visita cultural en el enlace del recinto.",
+      "en": "Check the venue link for cultural visit admission.",
+      "zh": "文化参观入场办法请查场馆链接。"
+    },
+    "stay": {
+      "es": "Tribunal es una base para los museos de Fuencarral. Al este, Chueca facilita el regreso a pie desde Hortaleza y el mercado de San Antón.",
+      "en": "Tribunal is a base for the Fuencarral museums. Further east, Chueca makes the walk back from Hortaleza and San Antón Market simple.",
+      "zh": "游丰卡拉尔街的博物馆，可以住 Tribunal 站附近。往东住丘埃卡，便于从奥塔莱萨街或圣安东市场步行回来。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Iglesia_de_San_Antonio_de_los_Alemanes",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Ve por Calle de la Puebla hasta la entrada.",
+        "Dentro, empieza por el eje del altar y levanta la vista despacio para seguir los frescos hasta la bóveda."
+      ],
+      "en": [
+        "Follow Calle de la Puebla to the entrance.",
+        "Inside, start on the altar axis and gradually look up to follow the frescoes into the vault."
+      ],
+      "zh": [
+        "沿普埃布拉街到入口。",
+        "入内后先看祭坛中轴，再慢慢抬头，让视线顺着壁画移到穹顶。"
+      ]
+    },
+    "summary": {
+      "es": "La Hermandad del Santo Refugio está vinculada al templo y ofrece información para la visita.",
+      "en": "The Brotherhood of the Holy Refuge is associated with the church and provides visitor information.",
+      "zh": "圣庇护兄弟会与教堂关系密切，并提供参观信息。"
+    },
+    "metro": "Gran Vía",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Calle de la Ballesta",
+      "Calle de la Puebla",
+      "Entrada de la iglesia"
+    ]
+  },
+  "museo-del-romanticismo": {
+    "scene": {
+      "es": "La disposición doméstica de los salones permite ver pinturas, muebles y objetos de uso diario en el mismo contexto.",
+      "en": "The domestic arrangement puts paintings, furniture and everyday objects in the context of a period home.",
+      "zh": "展厅保留宅邸布置，绘画、家具和日用品都能放回当时的居家环境中理解。"
+    },
+    "photography": {
+      "es": "Desde la acera opuesta de San Mateo, encuadra la portada y los balcones de la planta alta.",
+      "en": "From the opposite pavement on San Mateo, frame the entrance and upper-floor balconies.",
+      "zh": "在圣马特奥街对面人行道，把门廊和上层阳台一起拍下。"
+    },
+    "hours": {
+      "es": "Consulta el horario de la sede y el último acceso. Comprueba también el calendario de festivos.",
+      "en": "Check museum hours, last admission and the public holiday calendar.",
+      "zh": "请查场馆开放时段、最晚入场时间和节假日日历。"
+    },
+    "price": {
+      "es": "Consulta la entrada general, las reducciones y las franjas gratuitas en el enlace de visita.",
+      "en": "See the visit link for standard, reduced and free admission.",
+      "zh": "普通票、优惠票和免费时段请查参观链接。"
+    },
+    "stay": {
+      "es": "Tribunal es una base para los museos de Fuencarral. Al este, Chueca facilita el regreso a pie desde Hortaleza y el mercado de San Antón.",
+      "en": "Tribunal is a base for the Fuencarral museums. Further east, Chueca makes the walk back from Hortaleza and San Antón Market simple.",
+      "zh": "游丰卡拉尔街的博物馆，可以住 Tribunal 站附近。往东住丘埃卡，便于从奥塔莱萨街或圣安东市场步行回来。"
+    },
+    "source": "https://www.cultura.gob.es/mromanticismo/visita/horariosytarifas.html",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Fuencarral gira por San Mateo y entra en el palacete.",
+        "Detente en un salón para leer el mobiliario y la pintura como parte de la misma estancia."
+      ],
+      "en": [
+        "Turn from Fuencarral into San Mateo and enter the mansion.",
+        "Pause in a reception room to read its furniture and paintings as part of one setting."
+      ],
+      "zh": [
+        "从丰卡拉尔街拐入圣马特奥街进馆。",
+        "在一间会客厅停一会儿，把家具与绘画放在同一生活场景里看。"
+      ]
+    },
+    "summary": {
+      "es": "El palacete sirve de marco para mostrar la vida burguesa del siglo XIX.",
+      "en": "The mansion provides a setting for the museum’s account of nineteenth-century bourgeois life.",
+      "zh": "博物馆在宅邸中呈现十九世纪中产阶层的生活。"
+    },
+    "metro": "Tribunal",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Calle de Fuencarral",
+      "Calle de San Mateo",
+      "Entrada del museo"
+    ]
+  },
+  "museo-de-historia-de-madrid": {
+    "scene": {
+      "es": "La portada barroca del antiguo hospicio se reconoce desde Fuencarral. Dentro, la maqueta histórica ayuda a localizar el Madrid de otros siglos.",
+      "en": "The old hospice’s Baroque entrance is visible from Fuencarral. Inside, the historical model helps locate the city’s earlier streets.",
+      "zh": "从丰卡拉尔街能认出旧济贫院的巴洛克门廊。馆内的历史模型便于找出当年马德里的街道。"
+    },
+    "photography": {
+      "es": "Retrocede a la acera opuesta en Fuencarral para captar la portada barroca completa.",
+      "en": "Step back to the opposite pavement on Fuencarral to capture the entire Baroque entrance.",
+      "zh": "退到丰卡拉尔街对面人行道，把巴洛克门廊完整拍下来。"
+    },
+    "hours": {
+      "es": "De martes a domingo, de 10:00 a 20:00. Consulta el calendario municipal para festivos y cierres especiales.",
+      "en": "Tuesday to Sunday, 10:00–20:00. Use the city calendar for public holidays and special closures.",
+      "zh": "周二至周日 10:00–20:00。节假日及临时闭馆请查市政公告。"
+    },
+    "price": {
+      "es": "Entrada general gratuita. Consulta si la actividad elegida requiere reserva.",
+      "en": "General admission is free. Check whether your chosen activity requires a reservation.",
+      "zh": "常设参观免费，参加活动请查看是否需预约。"
+    },
+    "stay": {
+      "es": "Tribunal es una base para los museos de Fuencarral. Al este, Chueca facilita el regreso a pie desde Hortaleza y el mercado de San Antón.",
+      "en": "Tribunal is a base for the Fuencarral museums. Further east, Chueca makes the walk back from Hortaleza and San Antón Market simple.",
+      "zh": "游丰卡拉尔街的博物馆，可以住 Tribunal 站附近。往东住丘埃卡，便于从奥塔莱萨街或圣安东市场步行回来。"
+    },
+    "source": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Deporte/Gestiones-y-tramites/Museo-de-Historia-de-Madrid/?vgnextchannel=2858151c238fe410VgnVCM2000000c205a0aRCRD&vgnextfmt=default&vgnextoid=8f3079262ef5d010VgnVCM1000000b205a0aRCRD",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Sal en Tribunal y busca la portada de piedra en Fuencarral.",
+        "Dentro, reserva tiempo para la maqueta histórica y compara su trama con las calles por las que llegaste."
+      ],
+      "en": [
+        "Get off at Tribunal and find the stone entrance on Fuencarral.",
+        "Inside, make time for the historical model and compare its street plan with the streets you walked along."
+      ],
+      "zh": [
+        "在 Tribunal 站下车，沿丰卡拉尔街找石雕门廊。",
+        "进馆后给历史模型留些时间，并与刚走过的街道对照。"
+      ]
+    },
+    "summary": {
+      "es": "La maqueta histórica de Madrid permite reconocer el trazado de la ciudad antes de sus grandes ampliaciones.",
+      "en": "The historic model of Madrid shows the city’s layout before its major expansions.",
+      "zh": "馆内的马德里历史模型可以用来辨认城市大规模扩建前的格局。"
+    },
+    "metro": "Tribunal",
+    "heroAccess": {
+      "es": "Mar–dom desde las 10 h",
+      "en": "Tue–Sun from 10 am",
+      "zh": "周二至周日 10 时起"
+    },
+    "landmarks": [
+      "Metro Tribunal",
+      "Calle de Fuencarral",
+      "Portada del antiguo hospicio"
+    ]
+  },
+  "plaza-del-dos-de-mayo": {
+    "scene": {
+      "es": "El arco del antiguo cuartel y el monumento de Daoíz y Velarde anclan el recuerdo de 1808 en la plaza de Malasaña.",
+      "en": "The old barracks arch and the Daoíz and Velarde monument tie the story of 1808 to this Malasaña square.",
+      "zh": "旧兵营拱门和达奥伊斯、贝拉尔德纪念像，把1808年的故事留在了这座马拉萨尼亚广场里。"
+    },
+    "photography": {
+      "es": "Desde un lateral de la plaza, separa visualmente el monumento del arco para que ambos se lean en la foto.",
+      "en": "From the side of the square, separate the figures from the arch so both read clearly in the image.",
+      "zh": "从广场一侧拍，让雕像和拱门在画面里各有清楚轮廓。"
+    },
+    "hours": {
+      "es": "Espacio público de acceso libre. Sigue los pasos abiertos durante eventos o trabajos.",
+      "en": "Open public space. Use the marked routes during events or works.",
+      "zh": "公共空间自由通行。遇到活动或施工时，按标示通行。"
+    },
+    "price": {
+      "es": "El paseo exterior es gratuito.",
+      "en": "Outdoor viewing is free.",
+      "zh": "室外参观免费。"
+    },
+    "stay": {
+      "es": "Tribunal es una base para los museos de Fuencarral. Al este, Chueca facilita el regreso a pie desde Hortaleza y el mercado de San Antón.",
+      "en": "Tribunal is a base for the Fuencarral museums. Further east, Chueca makes the walk back from Hortaleza and San Antón Market simple.",
+      "zh": "游丰卡拉尔街的博物馆，可以住 Tribunal 站附近。往东住丘埃卡，便于从奥塔莱萨街或圣安东市场步行回来。"
+    },
+    "source": "https://es.wikipedia.org/wiki/Plaza_del_Dos_de_Mayo",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Entra por Calle de Daoíz y rodea el antiguo arco.",
+        "Mira el monumento de frente y luego cruza hacia las calles de Malasaña para continuar el paseo."
+      ],
+      "en": [
+        "Enter along Calle de Daoíz and circle the old arch.",
+        "See the monument head-on, then continue through the streets of Malasaña."
+      ],
+      "zh": [
+        "从道伊斯街走入广场，绕过旧拱门，正面看纪念像。",
+        "再转进马拉萨尼亚街巷。"
+      ]
+    },
+    "summary": {
+      "es": "La plaza recuerda el levantamiento madrileño del 2 de mayo de 1808.",
+      "en": "The square commemorates Madrid’s uprising of 2 May 1808.",
+      "zh": "广场纪念1808年5月2日马德里起义。"
+    },
+    "metro": "Tribunal",
+    "heroAccess": {
+      "es": "Paseo exterior",
+      "en": "Outdoor visit",
+      "zh": "室外游览"
+    },
+    "landmarks": [
+      "Calle de San Bernardo",
+      "Calle de Daoíz",
+      "Arco del antiguo cuartel"
+    ]
+  },
+  "palacio-de-longoria": {
+    "scene": {
+      "es": "Las líneas curvas de la fachada art nouveau se aprecian mejor desde la acera opuesta, especialmente en la esquina.",
+      "en": "The Art Nouveau façade’s curves read best from the opposite pavement, especially at the corner.",
+      "zh": "站到对面人行道，尤其是看街角处，可更清楚地辨认新艺术风格立面的曲线。"
+    },
+    "photography": {
+      "es": "Desde enfrente de la esquina, busca una toma oblicua que muestre las líneas de los balcones en los dos lados.",
+      "en": "Opposite the corner, take an oblique view showing the balcony lines on both sides.",
+      "zh": "从街角斜对面取景，让两侧阳台线条都入镜。"
+    },
+    "hours": {
+      "es": "La fachada se ve desde la calle. Para entrar, busca una visita anunciada por la SGAE.",
+      "en": "View the façade from the street. For an interior visit, look for a tour announced by the Spanish Society of Authors and Publishers.",
+      "zh": "街上即可看立面。想入内可查询西班牙作者与出版者协会公布的导览。"
+    },
+    "price": {
+      "es": "Ver el exterior desde la acera es gratuito.",
+      "en": "Viewing the exterior from the pavement is free.",
+      "zh": "从人行道观看外观免费。"
+    },
+    "stay": {
+      "es": "Tribunal es una base para los museos de Fuencarral. Al este, Chueca facilita el regreso a pie desde Hortaleza y el mercado de San Antón.",
+      "en": "Tribunal is a base for the Fuencarral museums. Further east, Chueca makes the walk back from Hortaleza and San Antón Market simple.",
+      "zh": "游丰卡拉尔街的博物馆，可以住 Tribunal 站附近。往东住丘埃卡，便于从奥塔莱萨街或圣安东市场步行回来。"
+    },
+    "source": "https://www.esmadrid.com/en/tourist-information/palacio-de-longoria",
+    "note": {
+      "es": "Deja libre el paso al detenerte para mirar o fotografiar.",
+      "en": "Keep the walkway clear when stopping to look or take photos.",
+      "zh": "停下观看或拍照时，请留出通行空间。"
+    },
+    "stages": {
+      "es": [
+        "Llega desde Hortaleza por Fernando VI y mira la curva de la esquina.",
+        "Después camina por la acera de enfrente para comparar el ornamento de ambas fachadas."
+      ],
+      "en": [
+        "Come from Hortaleza along Fernando VI and look at the curved corner.",
+        "Then walk along the opposite pavement to compare the decoration on both façades."
+      ],
+      "zh": [
+        "从奥塔莱萨街沿费尔南多六世街过来，先看转角曲面。",
+        "再到对面人行道逐一比较两侧外墙装饰。"
+      ]
+    },
+    "summary": {
+      "es": "El palacio es sede de la Sociedad General de Autores y Editores.",
+      "en": "The palace houses the Spanish Society of Authors and Publishers.",
+      "zh": "宫殿是西班牙作者与出版者协会的会址。"
+    },
+    "metro": "Chueca",
+    "heroAccess": {
+      "es": "Vista desde la calle",
+      "en": "Street-side viewing",
+      "zh": "从公共街面观看"
+    },
+    "landmarks": [
+      "Calle de Hortaleza",
+      "Calle de Fernando VI",
+      "Esquina de la fachada"
+    ]
+  },
+  "museo-arqueologico-nacional": {
+    "scene": {
+      "es": "La Dama de Elche es una buena referencia para empezar el recorrido por las colecciones ibéricas.",
+      "en": "The Lady of Elche is a useful starting point for exploring the Iberian collections.",
+      "zh": "从《埃尔切夫人》出发，可以顺着看伊比利亚文物展区。"
+    },
+    "photography": {
+      "es": "Desde la calle de Serrano, usa la verja como marco para la fachada del acceso al museo.",
+      "en": "From Serrano, use the railings to frame the museum entrance façade.",
+      "zh": "在塞拉诺街借入口围栏作画框，拍博物馆这侧的立面。"
+    },
+    "hours": {
+      "es": "Comprueba el cierre semanal, la última entrada y los días festivos en la web del museo.",
+      "en": "Check the museum website for weekly closure, last admission and public holidays.",
+      "zh": "请到馆方网站核对每周闭馆日、最晚入场时间和节假日。"
+    },
+    "price": {
+      "es": "Consulta la entrada general y las franjas de gratuidad en la web del museo.",
+      "en": "Check normal admission and free entry times on the museum website.",
+      "zh": "普通票及免费时段请查馆方网站。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.man.es/man/visita.html",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde la Puerta de Alcalá sigue Serrano hasta el acceso del museo.",
+        "Empieza por la colección ibérica si quieres hacer una visita centrada en la Dama de Elche."
+      ],
+      "en": [
+        "From Alcalá Gate, follow Serrano to the museum entrance.",
+        "Start with the Iberian collection for a visit focused on the Lady of Elche."
+      ],
+      "zh": [
+        "从阿尔卡拉门沿塞拉诺街到博物馆入口。",
+        "若想重点看《埃尔切夫人》，可先去伊比利亚藏品展区。"
+      ]
+    },
+    "summary": {
+      "es": "El museo ocupa el lado de Serrano del Palacio de Biblioteca y Museos Nacionales.",
+      "en": "The museum occupies the Serrano side of the Palace of the National Library and Museums.",
+      "zh": "博物馆占用国家图书馆与博物馆宫面向塞拉诺街的一侧。"
+    },
+    "metro": "Serrano",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Puerta de Alcalá",
+      "Calle de Serrano",
+      "Acceso del museo"
+    ]
+  },
+  "biblioteca-nacional-de-espana": {
+    "scene": {
+      "es": "Desde Recoletos se ve la gran escalinata. Consulta la agenda para entrar en una exposición o conocer la biblioteca mediante una visita.",
+      "en": "The large staircase faces Recoletos. Check the calendar for an exhibition or a library tour.",
+      "zh": "雷科莱托斯大道正对大台阶。想进入展览或参加图书馆导览，先查活动日历。"
+    },
+    "photography": {
+      "es": "Desde el paseo de Recoletos, alinea la escalinata con el pórtico para una vista frontal.",
+      "en": "From Paseo de Recoletos, align the stairs with the portico for a head-on view.",
+      "zh": "从雷科莱托斯大道取景，让台阶和柱廊沿画面中轴对齐。"
+    },
+    "hours": {
+      "es": "Exposiciones, visitas y salas de lectura siguen condiciones distintas. Consulta la actividad concreta.",
+      "en": "Exhibitions, tours and reading rooms have separate access conditions. Check the listing for your activity.",
+      "zh": "展览、导览和阅览室各有入场办法，请查所选活动的公告。"
+    },
+    "price": {
+      "es": "Consulta si la actividad requiere reserva. Las exposiciones se indican por separado en la agenda.",
+      "en": "Check whether your activity requires a booking. Exhibitions are listed separately in the calendar.",
+      "zh": "先确认所选活动是否需要预约，展览在日历上单独列出。"
+    },
+    "stay": {
+      "es": "Huertas facilita la vuelta a pie a Sol después de los museos. Atocha resulta práctica si llevas equipaje y llegas en tren.",
+      "en": "Huertas makes it easy to walk back to Sol after the museums. Atocha is handy if you are arriving by train with luggage.",
+      "zh": "住韦尔塔斯街一带，逛完博物馆可步行回太阳门。若搭火车到达并带着行李，住阿托查更方便。"
+    },
+    "source": "https://www.bne.es/es/visitanos",
+    "note": {
+      "es": "Comprueba el último acceso si vienes al final del día.",
+      "en": "Check last admission if you are coming late in the day.",
+      "zh": "当天较晚到访时，先查最晚入场时间。"
+    },
+    "stages": {
+      "es": [
+        "Desde Cibeles sube por Recoletos hasta la escalinata.",
+        "Antes de subir, identifica las figuras de la fachada y comprueba dónde se accede a la actividad que has elegido."
+      ],
+      "en": [
+        "Walk up Recoletos from Cibeles to the staircase.",
+        "Before going up, look at the façade figures and check where to enter for your chosen activity."
+      ],
+      "zh": [
+        "从西贝莱斯沿雷科莱托斯大道走到大台阶。",
+        "上台阶前先看立面人物雕像，再确认所选活动的入口。"
+      ]
+    },
+    "summary": {
+      "es": "La entrada de Recoletos corresponde a la biblioteca. El museo arqueológico del mismo conjunto tiene acceso por Serrano.",
+      "en": "The Recoletos entrance belongs to the library. The archaeological museum in the same complex has its own entrance on Serrano.",
+      "zh": "雷科莱托斯大道入口属于图书馆。同一建筑群内的考古博物馆从塞拉诺街另行进入。"
+    },
+    "metro": "Colón",
+    "heroAccess": {
+      "es": "Consultar horario de visita",
+      "en": "Check visiting hours",
+      "zh": "查看参观时段"
+    },
+    "landmarks": [
+      "Plaza de Cibeles",
+      "Paseo de Recoletos",
+      "Escalinata principal"
+    ]
   }
 }

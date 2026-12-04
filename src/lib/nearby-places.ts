@@ -2,9 +2,9 @@ import type { Locale } from '@/i18n/routing';
 import type { Operator } from './nearby';
 
 export type Localized = Record<Locale, string>;
-export type District = 'sol' | 'palacio' | 'letras' | 'gran-via';
+export type District = 'sol' | 'palacio' | 'letras' | 'gran-via' | 'latina' | 'oeste' | 'retiro' | 'norte';
 
-type Place = {
+export type Place = {
   slug: string;
   district: District;
   title: Localized;
@@ -21,6 +21,9 @@ type Place = {
   photo: string;
   photoSource: string;
   caption: Localized;
+  visit?: Localized;
+  management?: Localized;
+  managementSource?: string;
 };
 
 const t = (es: string, en: string, zh: string): Localized => ({ es, en, zh });

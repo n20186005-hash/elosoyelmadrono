@@ -2,6 +2,12 @@ import type { Locale } from '@/i18n/routing';
 import type { TopicContent } from '@/lib/topics';
 import { places, type District, type Localized } from './nearby-places';
 
+import newPlaces from './nearby-additions.json';
+import { nearbyCopy } from './nearby-copy';
+import type { Place } from './nearby-places';
+
+const allPlaces: Place[] = [...places, ...(newPlaces as Place[])];
+
 const t = (es: string, en: string, zh: string): Localized => ({ es, en, zh });
 
 export const nearbyTitle = t('Visitas cerca del Oso y el Madroño', 'Places to visit near El Oso y el Madroño', '熊与草莓树雕像周边景点');
@@ -11,6 +17,10 @@ const districtLabels: Record<District, Localized> = {
   palacio: t('Ópera y barrio de Palacio', 'Ópera and the Palace district', '歌剧院与王宫区'),
   letras: t('Barrio de las Letras y paseo del Prado', 'Literary Quarter and Paseo del Prado', '文学区与普拉多大道'),
   'gran-via': t('Gran Vía y Alcalá', 'Gran Vía and Alcalá', '格兰大道与阿尔卡拉街'),
+  latina: t('La Latina y Madrid de los Austrias', 'La Latina and Habsburg Madrid', '拉蒂纳与哈布斯堡老城'),
+  oeste: t('Plaza de España y Manzanares', 'Plaza de España and the Manzanares', '西班牙广场与曼萨纳雷斯河'),
+  retiro: t('Paseo del Prado y Retiro', 'Paseo del Prado and Retiro', '普拉多大道与丽池公园'),
+  norte: t('Malasaña y Chueca', 'Malasaña and Chueca', '马拉萨尼亚与丘埃卡'),
 };
 
 const cityAccess = t('Espacio municipal de uso público. Mira desde la zona peatonal o la acera, sin entrada para esta parada exterior.', 'Municipal public space. View from the pedestrian area or pavement, with no ticket for this outdoor stop.', '这里是市政府管理的公共空间。请在步行区或人行道观看，外部参观无需门票。');
@@ -20,6 +30,18 @@ const exterior = t('Esta parada se hace desde la vía pública mantenida por el 
 const parish = t('La parroquia gestiona el culto y el acceso interior. Confirma el horario en la puerta, especialmente durante las celebraciones.', 'The parish manages worship and interior access. Check the notice at the door, especially around services.', '礼拜与内部参观由堂区安排。请查看门口公告，尤其注意礼拜时段。');
 
 const administration = {
+  museoMunicipal: t('El Ayuntamiento de Madrid gestiona las visitas a este recinto.', 'Madrid City Council manages visits to this site.', '场馆参观由马德里市政府管理。'),
+  mercado: t('Consulta el calendario de la sede para planificar la visita. Los puestos atienden por separado.', 'Use the market calendar to plan the visit. Individual vendors serve customers separately.', '出行前请查市场开放日历，各摊位独立经营。'),
+  rastro: t('El Ayuntamiento de Madrid regula los puestos de venta en la vía pública.', 'Madrid City Council regulates trading on the public streets.', '公共街道上的摊位由马德里市政府管理。'),
+  fundacionAlba: t('La Fundación Casa de Alba organiza las visitas al palacio.', 'The Casa de Alba Foundation organises palace visits.', '宫殿导览由阿尔瓦家族基金会组织。'),
+  ministerioCultura: t('El museo pertenece a la red estatal del Ministerio de Cultura.', 'The museum is part of the Ministry of Culture’s national network.', '博物馆属西班牙文化部国家博物馆体系。'),
+  prado: t('El Museo Nacional del Prado gestiona la colección y el acceso a las salas.', 'The Museo Nacional del Prado manages the collection and gallery access.', '馆藏及展厅入场由普拉多国家博物馆管理。'),
+  csic: t('El Consejo Superior de Investigaciones Científicas (CSIC) gestiona el jardín.', 'Spain’s National Research Council (CSIC) manages the garden.', '植物园由西班牙国家研究委员会（CSIC）管理。'),
+  reina: t('El Museo Reina Sofía gestiona sus colecciones y el acceso a Sabatini y Nouvel.', 'The Reina Sofía Museum manages its collections and admission to Sabatini and Nouvel.', '馆藏及萨巴蒂尼楼、努维尔楼入场由索菲亚王后博物馆管理。'),
+  caixa: t('La Fundación ”la Caixa” programa el centro cultural y sus exposiciones.', 'The ”la Caixa” Foundation operates the cultural centre and its exhibitions.', '文化中心及展览由 ”la Caixa” 基金会运营。'),
+  armada: t('La Armada Española gestiona el Museo Naval a través del Instituto de Historia y Cultura Naval.', 'The Spanish Navy operates the Naval Museum through its Institute of Naval History and Culture.', '西班牙海军经由海军历史与文化研究所管理该博物馆。'),
+  ign: t('El Instituto Geográfico Nacional organiza las visitas al Real Observatorio.', 'The National Geographic Institute organises visits to the Royal Observatory.', '皇家天文台导览由西班牙国家地理研究所组织。'),
+  bne: t('La Biblioteca Nacional de España organiza el acceso a sus servicios y espacios culturales.', 'The National Library of Spain manages access to its services and cultural spaces.', '各项服务与文化空间的入场由西班牙国家图书馆管理。'),
   ayuntamiento: cityAccess,
   exterior,
   parroquia: parish,
@@ -49,18 +71,26 @@ function translate(format: (locale: Locale) => string): Localized {
 export const nearbyGroups = (locale: Locale) =>
   Object.entries(districtLabels).map(([district, labels]) => ({
     title: labels[locale],
-    items: places.filter((place) => place.district === district).map((place) => place.slug),
+    items: allPlaces.filter((place) => place.district === district).map((place) => place.slug),
   }));
 
-export const nearbyTopics: TopicContent[] = places.map((place) => {
+export const nearbyTopics: TopicContent[] = allPlaces.map((place) => {
   const { slug, district, title, address, operator, history, details, walk, question, answer, detailQuestion, detailAnswer, source, photo, photoSource, caption } = place;
   const group = districtLabels[district];
-  const access = administration[operator];
+  const access = place.management ?? administration[operator];
   const about = t(`Sobre ${title.es}`, `About ${title.en}`, `关于${title.zh}`);
+  const copy = nearbyCopy[slug];
+  const { heroAccess } = copy;
+  const metroFaq = copy.metro ? [{
+    question: t('¿Qué estación de metro me sirve para esta visita?', 'Which metro stop works for this visit?', '乘地铁来这里，可在哪站下车？'),
+    answer: t(`Puedes usar la estación ${copy.metro}. ${copy.stages.es[0]}`,
+      `You can use ${copy.metro} station. ${copy.stages.en[0]}`,
+      `可在 ${copy.metro} 站下车。 ${copy.stages.zh[0]}`),
+  }] : [];
   const photoStop = operator === 'ayuntamiento' || operator === 'exterior';
-  const visit = photoStop
+  const visit = place.visit ?? (photoStop
     ? t('Parada exterior · 10–20 min sugeridos', 'Outdoor stop · allow 10–20 min', '室外停留建议10至20分钟')
-    : t('Exterior: 10–20 min sugeridos. Para el interior, consulta la actividad.', 'Allow 10–20 min for the exterior. Check the activity listing for an inside visit.', '外观建议停留10至20分钟，内部参观时长请看场馆公告。');
+    : t('Exterior: 10–20 min sugeridos. Para el interior, consulta la actividad.', 'Allow 10–20 min for the exterior. Check the activity listing for an inside visit.', '外观建议停留10至20分钟，内部参观时长请看场馆公告。'));
   const description = translate((locale) => history[locale].split(/(?<=\.)\s/)[0]);
   const intro = t(
     `Visita ${title.es} desde el Oso y el Madroño. ${description.es}`,
@@ -68,7 +98,11 @@ export const nearbyTopics: TopicContent[] = places.map((place) => {
     `从熊与草莓树雕像步行到${title.zh}。${history.zh.split('。')[0]}。`,
   );
   const mapQuery = `${title.es}, ${address}, Madrid, España`;
-  const related = places.filter((other) => other.district === district && other.slug !== slug).map((other) => other.slug);
+  const related = allPlaces.filter((other) => other.district === district && other.slug !== slug).map((other) => other.slug);
+  if (place.visit) {
+    const connections: Partial<Record<District, string[]>> = { latina: ['plaza-mayor-desde-sol', 'iglesia-san-gines'], oeste: ['palacio-real', 'jardines-de-sabatini'], retiro: ['museo-thyssen-bornemisza', 'palacio-de-cibeles'], norte: ['edificio-telefonica', 'plaza-del-callao'] };
+    related.push(...(connections[district] ?? []));
+  }
 
   return {
     slug,
@@ -89,9 +123,13 @@ export const nearbyTopics: TopicContent[] = places.map((place) => {
         answer: walk,
       },
       { question: detailQuestion, answer: detailAnswer },
+      { question: t('¿Cuándo se puede visitar?', 'When can I visit?', '什么时候可以参观？'), answer: copy.hours },
+      { question: t('¿Hay que pagar entrada?', 'Do I need to pay admission?', '参观需要购票吗？'), answer: copy.price },
+      { question: t('¿Desde dónde se puede fotografiar?', 'Where can I take a photo?', '在哪里拍照合适？'), answer: copy.photography },
+      ...metroFaq,
     ],
     related,
-    updated: t('Última actualización: noviembre de 2026', 'Last updated: November 2026', '更新于2026年11月'),
-    place: { address, walk, visit, mapQuery, source, photo, photoSource, caption },
+    updated: place.visit ? t('Diciembre de 2026', 'December 2026', '2026年12月') : t('Última actualización: noviembre de 2026', 'Last updated: November 2026', '更新于2026年11月'),
+    place: { address, walk, visit, mapQuery, source, photo, photoSource, caption, heroAccess, managementSource: place.managementSource },
   };
 });

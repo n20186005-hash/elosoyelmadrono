@@ -32,6 +32,8 @@ export type TopicContent = {
     source: string;
     photo: string;
     photoSource: string;
+    managementSource?: string;
+    heroAccess?: Record<Locale, string>;
   };
 };
 
